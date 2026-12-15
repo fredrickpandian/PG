@@ -21,3 +21,13 @@
 .hero-panel .solve p{font-size:12px!important;line-height:1.3;margin:0!important;padding:0!important}
 .hero-panel .founder-mini{margin-top:8px!important;padding-top:8px!important}
 }
+
+/* Match the new logo's deep navy background across the entire header. */
+.top{background:#030330!important;border-bottom:1px solid rgba(200,164,93,.22)!important}
+.top .brand{background:#030330;border-radius:0;width:130px;height:80px}
+.top .brand img{width:150px!important;height:150px!important;transform:translate(-50%,-47%)}
+.top .nav{color:#fff!important}
+.top .nav .talk{background:var(--gold)!important;color:#101828!important}
+.top .menu-toggle{background:transparent!important;color:var(--gold)!important;border-color:rgba(200,164,93,.45)!important}
+@media(max-width:1050px){.top .nav{background:#030330!important;border-color:rgba(200,164,93,.25)!important}}
+@media(max-width:650px){.top .brand{width:108px;height:60px}.top .brand img{width:120px!important;height:120px!important;transform:translate(-50%,-47%)}}
