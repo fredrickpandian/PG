@@ -8,13 +8,38 @@
   <link rel="canonical" href="https://www.pandianglobal.com/" />
   <link rel="icon" href="favicon.png" type="image/png" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="nav-white.css?v=20261215-4" />
+  <link rel="stylesheet" href="nav-white.css?v=20261215-6" />
 <style id="header-navy-final">
 body header.top{background:#030330!important;background-image:none!important;backdrop-filter:none!important;border-bottom:1px solid rgba(200,164,93,.22)!important}
 body header.top .brand{background:transparent!important;border-radius:0!important}
 body header.top .nav{color:white!important}
 body header.top .menu-toggle{color:#c8a45d!important;background:transparent!important;border-color:rgba(200,164,93,.45)!important}
 @media(max-width:1050px){body header.top .nav{background:#030330!important}}
+
+/* Light-first brand palette, shared by desktop and mobile. */
+:root{--navy:#08082f;--deep:#030330;--gold:#e8c36a;--paper:#faf9f6;--warm:#f0eee8;--ink:#25283a;--muted:#52586a;--accent-ink:#85601e}
+body{background:var(--paper)}
+body header.top{box-shadow:0 4px 16px rgba(8,8,47,.08)!important}
+body header.top .menu-toggle{color:var(--gold)!important}
+body header.top .brand{height:74px!important;width:132px!important}
+body header.top .brand img{width:144px!important;height:144px!important;transform:translate(-50%,-47%)!important}
+main .hero{background:var(--paper)!important;color:var(--navy)!important}
+main .hero:before,main .hero:after{display:none!important;content:none!important}
+.hero h1{color:var(--navy)}
+.hero .eyebrow,.hero .panel-kicker,.hero-note strong{color:var(--accent-ink)!important}
+main .hero p,main .hero-note{color:var(--muted)!important}
+main .hero .btn-outline{color:var(--navy);border-color:rgba(8,8,47,.35)}
+.btn-gold,body header.top .nav .talk{background:var(--gold)!important;color:var(--navy)!important}
+main .hero-panel{background:#fff!important;border:1px solid #e3ded3!important;box-shadow:0 12px 35px rgba(8,8,47,.07)!important;backdrop-filter:none}
+.hero-panel:before{display:none}
+.service,.step{background:#fff;border-color:#e3ded3;box-shadow:0 8px 24px rgba(8,8,47,.05)}
+.icon{background:#f5edd9;color:var(--accent-ink)}
+.band{background:var(--warm);border-color:#e3ded3}
+.stat strong{color:var(--accent-ink)}
+.cta{background:var(--navy)!important;color:#fff}
+footer{background:var(--deep);color:#e7e5ed;border-top:1px solid rgba(232,195,106,.25)}
+@media(max-width:650px){body header.top .brand{width:108px!important;height:54px!important}body header.top .brand img{width:112px!important;height:112px!important;transform:translate(-50%,-47%)!important}main .hero-panel{box-shadow:0 6px 20px rgba(8,8,47,.06)!important}}
+
 </style>
 </head>
 <body>
